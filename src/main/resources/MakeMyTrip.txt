@@ -1,0 +1,4 @@
+
+1. Expense and Settlement is kept different to make sure if one user paid the one expense completly then the other user expense should be negative and settlement is zero.
+
+2.record is used to keep our entity structure unknow and DTO to have control on API request and response
