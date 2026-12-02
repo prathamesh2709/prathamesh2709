@@ -14,7 +14,7 @@ RUN mvn -B dependency:go-offline
 COPY src ./src
  # Copy source code
 
-RUN mvn clean package -DskipTests             \
+RUN mvn clean package -DskipTests             
     # Build the JAR (skip tests for speed)
 
 # ---------- Stage 2: Run ----------
