@@ -1,6 +1,6 @@
 package com.tripsync.document.service;
 
-import jakarta.mail.Multipart;
+
 import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.core.io.FileSystemResource;
