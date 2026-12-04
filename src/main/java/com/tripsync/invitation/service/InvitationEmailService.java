@@ -16,12 +16,11 @@ import org.springframework.web.client.RestClientException;
 
 @Slf4j
 @Service
-@RequiredArgsConstructor
 public class InvitationEmailService {
 
     private static final String RESEND_EMAILS_URL = "https://api.resend.com/emails";
 
-    private final RestClient restClient;
+    private final RestClient restClient=RestClient.create();
 
     @Value("${RESEND_API_KEY}")
     private String resendApiKey;
